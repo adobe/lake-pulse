@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.4](https://github.com/adobe/lake-pulse/compare/v0.3.3...v0.3.4) - 2026-12-29
+
+### Dependencies
+
+- *(deps)* update lance-index requirement from 14.0 to 15.0 ([#150](https://github.com/adobe/lake-pulse/pull/150))
+- *(deps)* update lance requirement from 14.0 to 15.0 ([#151](https://github.com/adobe/lake-pulse/pull/151))
+
 ## [0.3.3](https://github.com/adobe/lake-pulse/compare/v0.3.2...v0.3.3) - 2026-11-23
 
 ### Dependencies
